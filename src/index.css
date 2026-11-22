@@ -5,6 +5,7 @@
 html {
   scroll-padding-top: var(--nav-h);
   overflow-x: hidden;
+  scrollbar-gutter: stable;
 }
 
 body {

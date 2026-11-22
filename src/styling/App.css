@@ -3,7 +3,7 @@ body {
 	width: 100%;
 	min-height: 100%;
 	margin: 0;
-	background-color: #6B4226;
+	background-color: #F2F3D9;
 	color: #111;
 	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 	overflow-x: hidden;
@@ -35,23 +35,7 @@ main {
 	height: 10px;
 }
 
-.section:not(.home) {
-	position: relative;
-	padding-top: 96px;
-	padding-bottom: 96px;
-}
 
-.section:not(.home)::before {
-	content: '';
-	position: absolute;
-	top: 0;
-	left: 0;
-	right: 0;
-	height: 52px;
-	background: #ffde5c;
-	box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.08), 0 8px 20px rgba(0, 0, 0, 0.08);
-	z-index: 1;
-}
 
 .section-banner {
 	position: absolute;
@@ -123,7 +107,7 @@ main {
 }
 
 .home {
-	background: #eb7b30;
+	background: #F2F3D9;
 	color: #fff;
 	position: relative;
 	overflow: hidden;
@@ -143,10 +127,10 @@ main {
 	bottom: -180px;
 	width: 120px;
 	height: 120px;
-	background: rgba(255, 255, 255, 0.04);
-	border: 10.5px solid rgba(255, 255, 255, 0.721);
+	background: rgb(255, 255, 255);
+	border: 10.5px solid rgba(255, 255, 255, 1);
 	border-radius: 24px;
-	box-shadow: 0 0 0 1px rgba(255,255,255,0.18) inset;
+	box-shadow: 0 0 0 1px rgba(255,255,255,1) inset;
 	transform: rotate(45deg);
 	opacity: 0;
 	animation: riseSquare 8.4s infinite linear;
@@ -186,7 +170,7 @@ section#knitting .home-bg-squares .home-bg-square::before {
 	content: '';
 	position: absolute;
 	inset: 16%;
-	border: 7px solid rgba(255, 255, 255, 0.55);
+	border: 7px solid rgb(255, 255, 255);
 	border-radius: 999px;
 	opacity: 0.95;
 }
@@ -208,7 +192,7 @@ section#knitting .home-bg-squares .home-bg-square::before {
 	left: 6%;
 	width: 90px;
 	height: 90px;
-	border-color: rgba(255, 255, 255, 0.78);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 100px rgba(255, 255, 255, 0.28) inset;
 	animation-duration: 8.6s;
 	animation-delay: 0s;
@@ -225,8 +209,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 18%;
 	width: 140px;
 	height: 140px;
-	border-color: rgba(255, 229, 156, 0.95);
-	background: rgba(255, 229, 156, 0.08);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 229, 156, 0.24) inset;
 	animation-duration: 6.4s;
 	animation-delay: 0.4s;
@@ -236,7 +219,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 30%;
 	width: 80px;
 	height: 80px;
-	border-color: rgba(255, 204, 129, 0.96);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 204, 129, 0.22) inset;
 	animation-duration: 10.8s;
 	animation-delay: 1s;
@@ -246,7 +229,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 45%;
 	width: 110px;
 	height: 110px;
-	border-color: rgba(255, 152, 64, 0.9);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 152, 64, 0.22) inset;
 	animation-duration: 8.2s;
 	animation-delay: 1.8s;
@@ -257,8 +240,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 55%;
 	width: 100px;
 	height: 100px;
-	border-color: rgba(255, 255, 255, 0.7);
-	background: rgba(255, 255, 255, 0.12);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.22) inset;
 	animation-duration: 12.6s;
 	animation-delay: 0.6s;
@@ -270,7 +252,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 65%;
 	width: 130px;
 	height: 130px;
-	border-color: rgba(255, 190, 127, 0.96);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 190, 127, 0.22) inset;
 	animation-duration: 8s;
 	animation-delay: 2.2s;
@@ -282,7 +264,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 73%;
 	width: 78px;
 	height: 78px;
-	border-color: rgba(255, 235, 198, 0.88);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 235, 198, 0.22) inset;
 	animation-duration: 7.8s;
 	animation-delay: 1.3s;
@@ -292,7 +274,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 82%;
 	width: 115px;
 	height: 115px;
-	border-color: rgba(255, 170, 84, 0.95);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 170, 84, 0.22) inset;
 	animation-duration: 8.8s;
 	animation-delay: 1.9s;
@@ -302,8 +284,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 12%;
 	width: 72px;
 	height: 72px;
-	border-color: rgba(255, 242, 191, 0.98);
-	background: rgba(255, 242, 191, 0.1);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 242, 191, 0.24) inset;
 	animation-duration: 6.4s;
 	animation-delay: 1.2s;
@@ -313,7 +294,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 36%;
 	width: 88px;
 	height: 88px;
-	border-color: rgba(255, 210, 150, 0.9);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 210, 150, 0.18) inset;
 	animation-duration: 8.9s;
 	animation-delay: 2.4s;
@@ -323,8 +304,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 52%;
 	width: 65px;
 	height: 65px;
-	border-color: rgba(255, 237, 184, 0.95);
-	background: rgba(255, 237, 184, 0.14);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 237, 184, 0.24) inset;
 	animation-duration: 10.8s;
 	animation-delay: 0.9s;
@@ -334,7 +314,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 68%;
 	width: 96px;
 	height: 96px;
-	border-color: rgba(255, 173, 75, 0.92);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 173, 75, 0.2) inset;
 	animation-duration: 7.2s;
 	animation-delay: 2.1s;
@@ -344,8 +324,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 21%;
 	width: 118px;
 	height: 118px;
-	border-color: rgba(255, 225, 169, 0.95);
-	background: rgba(255, 225, 169, 0.1);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 225, 169, 0.2) inset;
 	animation-duration: 8.7s;
 	animation-delay: 3.0s;
@@ -355,7 +334,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	left: 79%;
 	width: 86px;
 	height: 86px;
-	border-color: rgba(255, 160, 84, 0.9);
+	border-color: rgb(11, 74, 110);
 	box-shadow: 0 0 0 1px rgba(255, 160, 84, 0.18) inset;
 	animation-duration: 5.9s;
 	animation-delay: 1.1s;
@@ -377,7 +356,7 @@ section#knitting .home-bg-squares .home-bg-square {
 @keyframes riseSquare {
 	0% {
 		transform: translateY(0) rotate(45deg) scale(1);
-		opacity: 0.22;
+		opacity: 1;
 	}
 	100% {
 		transform: translateY(-500%) rotate(58deg) scale(0.2);
@@ -421,10 +400,10 @@ section#knitting .home-bg-squares .home-bg-square {
 	width: 86px;
 	height: 86px;
 	border-radius: 50%;
-	background: rgba(255, 255, 255, 0.16);
-	border: 8px solid rgba(255, 255, 255, 0.292);
+	background: rgb(255, 255, 255);
+	border: 8px solid rgb(103, 167, 205);
 	box-shadow: 0 0 0 1px rgba(255,255,255,0.12) inset, 0 10px 24px rgba(0,0,0,0.12);
-	opacity: 0.40;
+	opacity: 0.4;
 	animation: none;
 	pointer-events: none;
 	will-change: transform;
@@ -434,7 +413,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 6%;
 	width: 72px;
 	height: 72px;
-	background: rgba(255, 255, 255, 0.2);
 	animation-duration: 21s;
 	animation-delay: 0s;
 }
@@ -443,7 +421,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 18%;
 	width: 96px;
 	height: 96px;
-	background: rgba(255, 232, 186, 0.22);
 	animation-duration: 27s;
 	animation-delay: 1.2s;
 }
@@ -452,7 +429,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 30%;
 	width: 82px;
 	height: 82px;
-	background: rgba(255, 255, 255, 0.16);
 	animation-duration: 22.9s;
 	animation-delay: 0.6s;
 }
@@ -461,7 +437,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 42%;
 	width: 68px;
 	height: 68px;
-	background: rgba(255, 207, 141, 0.2);
 	animation-duration: 25.4s;
 	animation-delay: 2s;
 }
@@ -470,7 +445,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 56%;
 	width: 106px;
 	height: 106px;
-	background: rgba(255, 255, 255, 0.18);
 	animation-duration: 28.8s;
 	animation-delay: 1.8s;
 }
@@ -479,7 +453,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 70%;
 	width: 88px;
 	height: 88px;
-	background: rgba(255, 215, 172, 0.2);
 	animation-duration: 21.2s;
 	animation-delay: 3.1s;
 }
@@ -488,7 +461,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 82%;
 	width: 62px;
 	height: 62px;
-	background: rgba(255, 255, 255, 0.16);
 	animation-duration: 26.4s;
 	animation-delay: 4.2s;
 }
@@ -497,7 +469,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 14%;
 	width: 54px;
 	height: 54px;
-	background: rgba(255, 255, 255, 0.2);
 	animation-duration: 18.8s;
 	animation-delay: 5.1s;
 }
@@ -506,7 +477,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 24%;
 	width: 116px;
 	height: 116px;
-	background: rgba(255, 236, 191, 0.16);
 	animation-duration: 31.6s;
 	animation-delay: 0.9s;
 }
@@ -515,7 +485,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 36%;
 	width: 74px;
 	height: 74px;
-	background: rgba(255, 255, 255, 0.17);
 	animation-duration: 22.2s;
 	animation-delay: 6.2s;
 }
@@ -524,7 +493,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 48%;
 	width: 90px;
 	height: 90px;
-	background: rgba(255, 214, 160, 0.18);
 	animation-duration: 24.6s;
 	animation-delay: 2.8s;
 }
@@ -533,7 +501,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 62%;
 	width: 58px;
 	height: 58px;
-	background: rgba(255, 255, 255, 0.15);
 	animation-duration: 22.8s;
 	animation-delay: 5.4s;
 }
@@ -542,7 +509,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 76%;
 	width: 66px;
 	height: 66px;
-	background: rgba(255, 216, 157, 0.18);
 	animation-duration: 27.9s;
 	animation-delay: 4.8s;
 }
@@ -551,7 +517,6 @@ section#knitting .home-bg-squares .home-bg-square {
 	top: 88%;
 	width: 78px;
 	height: 78px;
-	background: rgba(255, 255, 255, 0.17);
 	animation-duration: 24.2s;
 	animation-delay: 3.7s;
 }
@@ -590,8 +555,9 @@ section#knitting .home-bg-squares .home-bg-square {
 .hero-image {
 	flex: 1 1 420px;
 	max-width: 520px;
-	width: 100%;
-	border-radius: 16px;
+	width: 50%;
+	/* border-radius: 16px; */
+	border-radius: 100%;
 	box-shadow: 0 8px 24px rgba(0,0,0,0.25);
 }
 
@@ -631,7 +597,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	align-items: center;
 	gap: 8px;
 	padding: 5px 10px;
-	background: #2660A4;
+	background: rgb(11, 74, 110);
 	color: #fff;
 	font-size: 14px;
 	border-bottom: 2px solid #000;
@@ -682,7 +648,7 @@ section#knitting .home-bg-squares .home-bg-square {
 
 
 
-#projects { background: #7C3626; }
+#projects { background: #F2F3D9; }
 
 
 .projects-decorations {
@@ -880,8 +846,8 @@ section#knitting .home-bg-squares .home-bg-square {
 	opacity: 0.75;
 }
 
-#games { background: #646627; }
-#knitting { background: #8B4513; }
+#games { background: #F2F3D9; }
+#knitting { background: #F2F3D9; }
 
 .tag {
 	display: flex;
@@ -890,8 +856,8 @@ section#knitting .home-bg-squares .home-bg-square {
 	font:100 12px 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 	border-radius: 999px;
 	margin: 0 4px 8px 0;
-	background: #2660A4;
-	color: #FEFFE6;
+	background: rgb(11, 74, 110);
+	color: white;
 	width:auto;
 	font-size: 1rem;
 	font-weight: 600;
@@ -954,7 +920,6 @@ section#knitting .home-bg-squares .home-bg-square {
 }
 
 .card#project {
-	background: transparent;
 	border-radius: 24px;
 	overflow: hidden;
 	display: flex;
@@ -972,13 +937,13 @@ section#knitting .home-bg-squares .home-bg-square {
 }
 
 .card#game {
-	background: #f2f3d9;
+	background: #ffffff;
 	border-radius: 24px;
 	overflow: hidden;
 	display: flex;
 	flex-direction: column;
 	justify-content: flex-start;
-	box-shadow: 4px 4px 0px 4px rgba(0, 0, 0, 0.199);
+	box-shadow: 4px 4px 0px 4px rgba(0, 0, 0, 0.1);
 	text-align: left;
 	height: 100%;
 	padding: 0 0 20px 0;
@@ -1196,7 +1161,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	display: flex;
 	justify-content: flex-end;
 	padding: 8px 12px;
-	background: #2660A4;
+	background: rgb(11, 74, 110);
 	color: #fff;
 	font-size: 14px;
 	border-bottom: 2px solid #000;
@@ -1256,14 +1221,14 @@ section#knitting .home-bg-squares .home-bg-square {
 	position: relative;
 	pointer-events: all;
 	cursor: pointer;
-	background: #f2f3d9;
+	background: #ffffff;
 	border-radius: 24px;
 	overflow: hidden;
 	display: flex;
 	flex-direction: column;
 	align-items: flex-start;
 	justify-content: flex-start;
-	border: 0;
+	border: 2;
 	text-align: left;
 	height: 100%;
 	padding: 18px 20px 20px;
