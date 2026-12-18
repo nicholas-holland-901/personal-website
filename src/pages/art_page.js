@@ -2,23 +2,13 @@ import '../styling/App.css';
 import '../styling/BackgroundParticles.scss';
 import Navbar from '../components/Navbar';
 import React from 'react';
-import { CgBorderStyleSolid } from "react-icons/cg";
-import { CgMinimize } from "react-icons/cg";
-import { CgClose } from "react-icons/cg";
-import WoodtrailThumbnail from "../styling/woodtrail_thumbnail.png"
-import PollyKittenThumbnail from "../styling/pollykitten_thumbnail.png"
-import CellEstThumbnail from "../styling/pygame_platformer_image.png"
-import LEDMatrixFront from "../styling/led_matrix_front.png";
-import LEDMatrixBack from "../styling/led_matrix_back.png";
 import BloomPulloverImage from "../styling/bloom_pullover.jpeg"
 import ArmWarmersImage from "../styling/arm_warmers.png"
 import CrochetCardiganImage from "../styling/crochet_cardigan_green.jpeg"
 import CrochetGlovesImage from "../styling/crochet_gloves.jpg"
 import KnitFishImage from "../styling/knit_fish.png"
-import StickerStar from '../styling/stars.png';
 import StickerOlives from '../styling/olives.png';
 import StickerClover from '../styling/clover.png';
-import StickerFish from '../styling/fish_sticker.png';
 
 
 function App() {

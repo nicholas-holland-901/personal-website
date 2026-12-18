@@ -11,7 +11,8 @@
     box-sizing: border-box;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     /* background: #eaaa00; */
-    background: rgb(11, 74, 110);
+    /* background: rgb(11, 74, 110); */
+    background: #0B6E4F;
     z-index: 2000;
 }
 
@@ -65,7 +66,7 @@
 
 @media (max-width: 760px) {
 
-    .navbar_links {
+    .navbar .navbar_links {
         position: fixed;
         top: 0;
         left: 0;
@@ -73,20 +74,33 @@
         width: 100%;
         display: flex;
         align-items: center;
+        justify-content: space-evenly;
         height: var(--nav-h);
         box-sizing: border-box;
         font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-        background: rgb(11, 74, 110);
+        /* background: rgb(11, 74, 110); */
+        background: #0B6E4F;
         z-index: 2000;
         margin: 0px;
         gap: 0px;
+        padding: 0 4px;
     }
 
+    .navbar .navbar_links li {
+        flex: 1 1 0;
+        min-width: 0;
+        text-align: center;
+    }
 
+    .navbar .navbar_links li[aria-hidden="true"] {
+        display: none;
+    }
 
-    .navbar_links a, .navbar_links p {
+    .navbar .navbar_links a,
+    .navbar .navbar_links p {
         font-size: 12px;
-        margin-right: auto;
+        margin: 0;
+        white-space: nowrap;
     }
 
 }

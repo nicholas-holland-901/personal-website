@@ -2,25 +2,13 @@ import '../styling/App.css';
 import '../styling/BackgroundParticles.scss';
 import Navbar from '../components/Navbar';
 import React from 'react';
-import { CgBorderStyleSolid } from "react-icons/cg";
-import { CgMinimize } from "react-icons/cg";
 import { CgClose } from "react-icons/cg";
 import RoomtoGrowThumbnail from "../styling/room_to_grow_thumbnail.png"
 import WoodtrailThumbnail from "../styling/woodtrail_thumbnail.png"
 import PollyKittenThumbnail from "../styling/pollykitten_thumbnail.png"
-import NUSeal from "../styling/nu_seal.png"
-import HeadshotEyesOpen from "../styling/bug_self.PNG";
-import HeadshotEyesClosed from "../styling/bug_self_eyes_closed.PNG";
 import LEDMatrixFront from "../styling/led_matrix_front.png";
 import LEDMatrixBack from "../styling/led_matrix_back.png";
-import BloomPulloverImage from "../styling/bloom_pullover.jpeg"
-import ArmWarmersImage from "../styling/arm_warmers.png"
-import CrochetCardiganImage from "../styling/crochet_cardigan_green.jpeg"
-import CrochetGlovesImage from "../styling/crochet_gloves.jpg"
-import KnitFishImage from "../styling/knit_fish.png"
 import StickerStar from '../styling/stars.png';
-import StickerOlives from '../styling/olives.png';
-import StickerClover from '../styling/clover.png';
 import StickerFish from '../styling/fish_sticker.png';
 import RendererName from '../styling/renderer_image_name.png';
 import RendererLight from '../styling/light_box_renderer.png';
@@ -237,13 +225,13 @@ function App() {
               <article id="game" className="card">
                 <img src={ RoomtoGrowThumbnail } alt="room_to_grow_game_thumbnail" />
                 <h3>Room to Grow</h3>
-                <p>A puzzle game for growing flowers</p>
+                <p>A puzzle game for growing flowers made in 10 days</p>
                 <div className="tag-holder">
                   <label className="tag">GDScript</label>
                   <label className="tag">Godot</label>
                   <label className="tag">GIMP</label>
                 </div>
-                <a className="btn" href="https://teenytort.itch.io/room-to-grow" target="_blank" rel="noopener noreferrer">View on itch.io</a>
+                <a className="btn" href="https://armorgames.com/room-to-grow-game/19755" target="_blank" rel="noopener noreferrer">View on armorgames.com</a>
               </article>
 
 

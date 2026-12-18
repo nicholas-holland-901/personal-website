@@ -108,6 +108,7 @@ main {
 
 .home {
 	background: #F2F3D9;
+	/* background: #eb7b30; */
 	color: #fff;
 	position: relative;
 	overflow: hidden;
@@ -400,10 +401,10 @@ section#knitting .home-bg-squares .home-bg-square {
 	width: 86px;
 	height: 86px;
 	border-radius: 50%;
-	background: rgb(255, 255, 255);
+	background: rgba(255, 255, 255, 0);
 	border: 8px solid rgb(103, 167, 205);
 	box-shadow: 0 0 0 1px rgba(255,255,255,0.12) inset, 0 10px 24px rgba(0,0,0,0.12);
-	opacity: 0.4;
+	opacity: 1;
 	animation: none;
 	pointer-events: none;
 	will-change: transform;
@@ -565,13 +566,14 @@ section#knitting .home-bg-squares .home-bg-square {
 .letter {
 	display: inline-block;
 	transition: transform 0.12s ease;
-	color: #000;
+	color: black;
 	pointer-events: none;
 	white-space: normal;
 }
 
 .hero-title, .hero-sub {
-	color: #000;
+	/* color: #000; */
+	color: white;
 	display: inline-block;
 	max-width: 100%;
 	white-space: normal;
@@ -667,67 +669,7 @@ section#knitting .home-bg-squares .home-bg-square {
 	pointer-events: none;
 	user-select: none;
 	transform: rotate(-6deg);
-	animation: stickerFloat 5.5s ease-in-out infinite;
 	border-radius: 12px;
-}
-
-@keyframes stickerFloat {
-	0%, 100% {
-		transform: rotate(-6deg) translate3d(0, 0, 0);
-	}
-	50% {
-		transform: rotate(-3deg) translate3d(0, -8px, 0);
-	}
-}
-
-.home-decorations .sticker-left {
-	animation-duration: 6.2s;
-	animation-delay: 0.2s;
-}
-
-.home-decorations .sticker-right {
-	animation-duration: 4.8s;
-	animation-delay: 0.6s;
-}
-
-.projects-decorations .sticker-left {
-	animation-duration: 5.4s;
-	animation-delay: 0.1s;
-}
-
-.projects-decorations .sticker-right {
-	animation-duration: 6.8s;
-	animation-delay: 0.4s;
-}
-
-.projects-decorations .sticker-bottom {
-	animation-duration: 5.8s;
-	animation-delay: 0.3s;
-}
-
-.projects-decorations .sticker-bottom-right {
-	animation-duration: 4.6s;
-	animation-delay: 0.7s;
-}
-
-.games-decorations .sticker-left {
-	animation-duration: 5.1s;
-	animation-delay: 0.5s;
-}
-
-.games-decorations .sticker-right {
-	animation-duration: 6.4s;
-	animation-delay: 0.2s;
-}
-
-.knitting-decorations .sticker-left {
-	animation-duration: 5.7s;
-	animation-delay: 0.8s;
-}
-
-.knitting-decorations .sticker-right {
-	animation-duration: 4.9s;
-	animation-delay: 0.4s;
 }
 
 .sticker-left {
@@ -754,7 +696,7 @@ section#knitting .home-bg-squares .home-bg-square {
 }
 
 .home-decorations .sticker-left {
-	left: 3%;
+	left: 8%;
 	top: 12%;
 	width: 200px;
 	height: 230px;
@@ -762,7 +704,7 @@ section#knitting .home-bg-squares .home-bg-square {
 }
 
 .home-decorations .sticker-right {
-	right: 8%;
+	right: 9%;
 	top: 56%;
 	width: 80px;
 	height: 180px;
@@ -795,7 +737,7 @@ section#knitting .home-bg-squares .home-bg-square {
 
 .projects-decorations .sticker-bottom-right {
 	right: 3%;
-	bottom: 30%;
+	bottom: 20%;
 	transform: rotate(15deg);
 	width: 100px;
 	height: 150px;
@@ -952,7 +894,7 @@ section#knitting .home-bg-squares .home-bg-square {
 }
 
 .card#knitting {
-	background: #f2f3d9;
+	background: #ffffff;
 	border-radius: 24px;
 	overflow: hidden;
 	display: flex;
@@ -1110,7 +1052,7 @@ section#knitting .home-bg-squares .home-bg-square {
 }
 
 .modal-content {
-	background: #F2F3D9;
+	background: #FFFFFF;
 	width: min(760px, 100%);
 	max-height: min(86vh, 900px);
 	overflow: auto;
@@ -1304,6 +1246,10 @@ section#knitting .home-bg-squares .home-bg-square {
 		min-height: auto;
 		padding: 20px 14px 28px;
 	}
+	.section.home {
+		min-height: calc(100vh - var(--nav-h));
+		padding: 24px 14px;
+	}
 	.section:not(.home) {
 		padding-top: 72px;
 		padding-bottom: 48px;
@@ -1345,21 +1291,35 @@ section#knitting .home-bg-squares .home-bg-square {
 
 	.hero-content {
 		padding-top: 20px;
+		width: 100%;
+		max-width: 100%;
+		gap: 16px;
+		box-sizing: border-box;
+	}
+
+	.hero-copy-inner {
+		width: 100%;
+		max-width: 360px;
+		margin: 0 auto;
 	}
 
 	.hero-content h1 {
-		font-size: 34px;
+		font-size: clamp(26px, 8vw, 34px);
 		line-height: 1.1;
 	}
 
 	.hero-content p {
-		font-size: 16px;
-		max-width: 100%;
+		font-size: clamp(14px, 4.2vw, 16px);
+		max-width: 320px;
+		margin: 0 auto 16px;
 	}
 
 	.hero-image {
-		max-width: 100%;
-		width: 100%;
+		display: block;
+		width: clamp(180px, 55vw, 280px);
+		max-width: 280px;
+		height: auto;
+		margin: 0 auto 16px;
 	}
 
 

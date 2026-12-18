@@ -6,14 +6,11 @@ import { CgBorderStyleSolid } from "react-icons/cg";
 import { CgMinimize } from "react-icons/cg";
 import { CgClose } from "react-icons/cg";
 import NUSeal from "../styling/nu_seal.png"
-import HeadshotEyesOpen from "../styling/bug_self.PNG";
-import HeadshotEyesClosed from "../styling/bug_self_eyes_closed.PNG";
+import HeadshotEyesOpen from "../styling/irl_picture_cropped.jpg";
 import LEDMatrixFront from "../styling/led_matrix_front.png";
 import LEDMatrixBack from "../styling/led_matrix_back.png";
 import StickerStar from '../styling/stars.png';
 import StickerOlives from '../styling/olives.png';
-import StickerClover from '../styling/clover.png';
-import StickerFish from '../styling/fish_sticker.png';
 import RendererName from '../styling/renderer_image_name.png';
 import RendererLight from '../styling/light_box_renderer.png';
 
@@ -205,7 +202,7 @@ function App() {
                   <HeroText text="Nicholas Holland" className="hero-title" />
                 </h1>
                 <p>
-                  <HeroText text="Computer Engineer & Game Developer" className="hero-sub" />
+                  <HeroText text="Computer Engineer & Game Developer @ Northwestern University" className="hero-sub" />
                 </p>
               </div>
           </div>
